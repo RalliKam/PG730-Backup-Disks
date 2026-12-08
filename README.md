@@ -3,7 +3,7 @@
 
 This repository contains raw disk images of the **14-disk backup and system set** (dated **May 22, 1992**) for the **Siemens SIMATIC PG 730** industrial programming device.
 
-These images are preserved for historical archiving of industrial automation hardware, system recovery, and emulation (e.g., in **86Box**, **PCem**, or **QEMU**).
+These images are preserved for historical archiving of industrial automation hardware, system recovery.
 
 ## Included Software Environment
 
