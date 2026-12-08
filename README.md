@@ -44,9 +44,9 @@ These images are preserved for historical archiving of industrial automation har
 ### 1. Write to Physical Floppy Disks (Windows)
 Use **WinImage** or **RawWrite for Windows** to write the `.img` files in raw sector mode onto formatted 1.44 MB floppy disks.
 
-### 2. Emulation (86Box / PCem)
-1. Configure a virtual machine with an **Intel 80386SX** CPU, VGA graphics, and a 3.5" 1.44 MB floppy drive.
-2. Mount `DISK_01.img` into drive `A:` to boot or run the installation/recovery utility.
+### 2. Emulation 
+1. Does not run on Virtual Box.
+
 
 ## Legal Disclaimer
 
